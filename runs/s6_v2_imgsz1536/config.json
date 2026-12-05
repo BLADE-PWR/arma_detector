@@ -1,0 +1,19 @@
+{
+  "name": "s6_v2_imgsz1536",
+  "timestamp": "2026-10-31T18:25:21",
+  "data": "/content/dataset_v2/data.yaml",
+  "params": {
+    "model": "yolo11n.pt",
+    "imgsz": 1536,
+    "batch": 8,
+    "epochs": 200,
+    "patience": 40,
+    "seed": 42,
+    "aug_preset": null
+  },
+  "changes_vs_baseline": {
+    "imgsz": 1536,
+    "data": "dataset_v2"
+  },
+  "note": "only change vs s5_data_v2: imgsz 1280 -> 1536 (batch 8 unchanged)"
+}

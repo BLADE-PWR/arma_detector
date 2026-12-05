@@ -1,0 +1,17 @@
+{
+  "name": "s3_imgsz_1536",
+  "timestamp": "2026-10-24T20:50:58",
+  "data": "/content/dataset/data.yaml",
+  "params": {
+    "model": "yolo11n.pt",
+    "imgsz": 1536,
+    "batch": 8,
+    "epochs": 200,
+    "patience": 40,
+    "seed": 42
+  },
+  "changes_vs_baseline": {
+    "imgsz": 1536
+  },
+  "note": "only change: imgsz 1536 instead of 1280 (batch 8 unchanged)"
+}

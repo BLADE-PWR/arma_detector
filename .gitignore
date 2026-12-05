@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+
+# data, recordings and weights
+raw*/
+dataset*/
+*.zip
+*.mp4
+*.mkv
+*.pt
+*.onnx
+*.engine
+runs/**/weights/
+runs/**/track_*/
+
+.vscode/
+.idea/

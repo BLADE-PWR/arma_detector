@@ -1,0 +1,7 @@
+ultralytics==8.4.183
+albumentations==2.0.8
+opencv-python>=4.8
+numpy>=1.24
+pillow
+pyyaml
+lap>=0.5

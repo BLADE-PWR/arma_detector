@@ -1,0 +1,110 @@
+{
+  "mAP50": 0.4220964312408535,
+  "mAP50_95": 0.2531432533031491,
+  "precision": 0.6698864111265734,
+  "recall": 0.438378044671882,
+  "per_class": {
+    "soldier_standing": 0.5391838736838055,
+    "soldier_kneeling": 0.21071701104910634,
+    "soldier_prone": 0.19626836934958786,
+    "tank": 0.5585474853071202,
+    "military_vehicle": 0.6057654168146474
+  },
+  "imgsz": 1280,
+  "split": "valid",
+  "data": "dataset_v2_small",
+  "by_size": {
+    "small": {
+      "images": 113,
+      "mAP50": 0.30677197262453726,
+      "recall": 0.36393394183602085
+    },
+    "medium": {
+      "images": 38,
+      "mAP50": 0.7255107146299498,
+      "recall": 0.6642719350572068
+    },
+    "large": {
+      "images": 70,
+      "mAP50": 0.730614777525141,
+      "recall": 0.7023437648043315
+    }
+  },
+  "by_scenario": {
+    "building_lone": {
+      "images": 10,
+      "mAP50": 0.5585369725982834,
+      "recall": 0.38609531507391115
+    },
+    "checkpoint": {
+      "images": 15,
+      "mAP50": 0.17459502003394273,
+      "recall": 0.1392156862745098
+    },
+    "clutter": {
+      "images": 45,
+      "mAP50": 0.0,
+      "recall": 0.0
+    },
+    "convoy": {
+      "images": 10,
+      "mAP50": 0.875,
+      "recall": 0.8712631161987436
+    },
+    "dug_in_infantry": {
+      "images": 18,
+      "mAP50": 0.5322711263207853,
+      "recall": 0.5438971768427574
+    },
+    "foot_patrols": {
+      "images": 10,
+      "mAP50": 0.8181146292359689,
+      "recall": 0.703125
+    },
+    "groups_down": {
+      "images": 35,
+      "mAP50": 0.2554635769961725,
+      "recall": 0.46958568738229756
+    },
+    "hard_negatives": {
+      "images": 9,
+      "mAP50": 0.0,
+      "recall": 0.0
+    },
+    "infantry_spread": {
+      "images": 47,
+      "mAP50": 0.24625024676324456,
+      "recall": 0.3004730930084514
+    },
+    "motor_pool": {
+      "images": 24,
+      "mAP50": 0.856059666489369,
+      "recall": 0.8154761904761904
+    },
+    "patrol_field": {
+      "images": 13,
+      "mAP50": 0.7864985432381663,
+      "recall": 0.7
+    },
+    "patrol_road": {
+      "images": 10,
+      "mAP50": 0.8245403868436396,
+      "recall": 0.6842105263157895
+    },
+    "size_ladder": {
+      "images": 5,
+      "mAP50": 0.40293333333333337,
+      "recall": 0.3245083826965636
+    },
+    "squads_split": {
+      "images": 10,
+      "mAP50": 0.7525826043197641,
+      "recall": 0.6491228070175439
+    },
+    "tank_platoon": {
+      "images": 11,
+      "mAP50": 0.25,
+      "recall": 0.25
+    }
+  }
+}

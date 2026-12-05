@@ -1,0 +1,15 @@
+{
+  "name": "s1_baseline",
+  "timestamp": "2026-10-21T15:12:12",
+  "data": "/content/dataset/data.yaml",
+  "params": {
+    "model": "yolo11n.pt",
+    "imgsz": 1280,
+    "batch": 8,
+    "epochs": 200,
+    "patience": 40,
+    "seed": 42
+  },
+  "changes_vs_baseline": {},
+  "note": "baseline: 7 classes (soldier in 3 poses), yolo11n@1280"
+}

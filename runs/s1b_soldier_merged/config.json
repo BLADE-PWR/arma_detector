@@ -1,0 +1,17 @@
+{
+  "name": "s1b_soldier_merged",
+  "timestamp": "2026-10-21T19:35:09",
+  "data": "/content/dataset_5cls/data.yaml",
+  "params": {
+    "model": "yolo11n.pt",
+    "imgsz": 1280,
+    "batch": 8,
+    "epochs": 200,
+    "patience": 40,
+    "seed": 42
+  },
+  "changes_vs_baseline": {
+    "data": "dataset_5cls"
+  },
+  "note": "only change: soldier_standing/kneeling/prone merged into soldier"
+}
