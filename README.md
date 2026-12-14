@@ -47,6 +47,7 @@ only to train (`tools/extend_dataset.py`). Each run changes one thing against th
 
 `valid`: 322 frames from 72 scenes, the same set for all runs.
 `valid_small`: 275 frames from the second session, mostly small objects (median soldier 36 px).
+`test`: 323 frames from scenes not used in training, evaluated for the baseline and the final model only.
 
 | run | change | mAP50 valid | mAP50-95 valid | mAP50 valid_small |
 |---|---|---|---|---|
@@ -54,10 +55,14 @@ only to train (`tools/extend_dataset.py`). Each run changes one thing against th
 | s1b_soldier_merged | three poses as one class | 0.803 | 0.541 | |
 | s3_imgsz_1536 | imgsz 1536 | 0.815 | 0.515 | 0.513 |
 | s4_noise | video-like augmentations | 0.829 | 0.514 | 0.489 |
+| s5_data_v2 | dataset v2 | 0.833 | 0.563 | 0.882 |
 | s6_v2_imgsz1536 | dataset v2 and imgsz 1536 | 0.863 | 0.599 | 0.891 |
 
 `python tools/compare_runs.py` prints the `valid` table. The breakdown per class and per object size is in
 `runs/<run>/eval_valid.json`.
+
+On `test` s1_baseline reaches mAP50 0.814 and mAP50-95 0.493, and s6_v2_imgsz1536 0.858 and 0.578
+(`python tools/evaluate.py --run <run> --split test`, saved in `runs/<run>/eval_test.json`).
 
 ## Tracking on video
 
